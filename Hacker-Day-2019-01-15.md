@@ -14,3 +14,6 @@
 * Nico
    * Worked on ibex-sirius visualization for TGGs
    * Fixed Bug in eMoflon::IBeX
+
+* Sebastian
+   * Refactored the stochastic GT simulation framework in order to integrate eMoflon::Ibex in the future
