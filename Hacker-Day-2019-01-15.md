@@ -5,3 +5,10 @@
 * David:
    * Integrate automatic casting on arbitrary patterns for eMoflon::TIE-GT
    * Continue Tutorial for eMoflon::TIE-GT
+
+* Lars
+   * Fixed Bug in our Handbook
+   * Migrated ibex TGGs to TiE
+
+* Nico
+   * Worked on ibex-sirius visualization for TGGs
