@@ -13,3 +13,4 @@
 
 * Nico
    * Worked on ibex-sirius visualization for TGGs
+   * Fixed Bug in eMoflon::IBeX
