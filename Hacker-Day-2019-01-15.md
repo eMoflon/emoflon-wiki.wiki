@@ -1,10 +1,10 @@
 # Planned tasks
-* Roland:
+* Roland
    * Cleanup and handover of eMoflon::TIE-GT
    * Usability improvements in eMoflon::TIE-GT
    * Migration to Democles 0.5.0 completed.
 
-* David:
+* David
    * Integrate automatic casting on arbitrary patterns for eMoflon::TIE-GT
    * Continue Tutorial for eMoflon::TIE-GT
 
